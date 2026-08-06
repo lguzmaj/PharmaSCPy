@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Data
+# ---------------------------------------------------------------------------
+# The Medicare Part D extracts are large and re-downloadable from CMS, so they
+# live locally under PharmaSCPy/data/ without being versioned. The small
+# hand-built workbooks in data/reference/ are NOT ignored - they can't be
+# re-downloaded, so they stay in the repo.
+PharmaSCPy/data/*.csv
+PharmaSCPy/data/raw/
+
+# ---------------------------------------------------------------------------
+# Environments and Python scratch
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# ---------------------------------------------------------------------------
+# Solver logs and stray shell artifacts
+# ---------------------------------------------------------------------------
+*.log
+nul
+
+# ---------------------------------------------------------------------------
+# Notebook-generated figures and interactive maps.
+# All of these are recreated by re-running the notebooks. The tiny
+# cost_breakdown_*.json result files are deliberately kept under version
+# control, since they are the interface between the case notebooks and
+# psc_cost_comparison.ipynb.
+# ---------------------------------------------------------------------------
+supply_chain_*.html
+supply_chain_*_cartopy.png
+supply_chain_*animation*.gif
+module_production_matrix.png
+module_production_expected_value.png
+total_operational_cost.png
+cost_breakdown_by_category.png
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/

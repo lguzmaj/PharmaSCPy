@@ -1,0 +1,28 @@
+{
+  "case": "mobile",
+  "categories": [
+    "Raw Materials",
+    "API Synthesis",
+    "Tableting",
+    "Transportation",
+    "Electricity",
+    "Cold Utility",
+    "Hot Utility",
+    "Inventory",
+    "Module Movement"
+  ],
+  "costs": {
+    "Raw Materials": 502631.93993301224,
+    "API Synthesis": 1928548.689690722,
+    "Tableting": 863515.505,
+    "Transportation": 27513619.168163683,
+    "Electricity": 99721.98763070194,
+    "Cold Utility": 5495128.824770186,
+    "Hot Utility": 9241265.471601596,
+    "Inventory": 23922.00516,
+    "Module Movement": 7944.173741078046
+  },
+  "activation_cost": 4000000.0,
+  "expected_operational": 45676297.765690975,
+  "total_expected": 49676297.765690975
+}
