@@ -1,0 +1,28 @@
+{
+  "case": "fixed_centralized",
+  "categories": [
+    "Raw Materials",
+    "API Synthesis",
+    "Tableting",
+    "Transportation",
+    "Electricity",
+    "Cold Utility",
+    "Hot Utility",
+    "Inventory",
+    "Module Movement"
+  ],
+  "costs": {
+    "Raw Materials": 417520.24033240986,
+    "API Synthesis": 1959937.0631578946,
+    "Tableting": 744776.084,
+    "Transportation": 42267186.46657896,
+    "Electricity": 94253.13455760843,
+    "Cold Utility": 5110964.953416757,
+    "Hot Utility": 8747006.378609853,
+    "Inventory": 0.0,
+    "Module Movement": 0.0
+  },
+  "activation_cost": 1800000.0,
+  "expected_operational": 59341644.320653476,
+  "total_expected": 61141644.320653476
+}

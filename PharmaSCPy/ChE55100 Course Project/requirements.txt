@@ -1,0 +1,18 @@
+# ChE 55100 Project 2 starter kit.
+# Versions below are the ones the notebook was tested against.
+#
+#   python -m pip install -r requirements.txt
+#
+# HiGHS is the solver. It is open source and needs no license, which is the
+# whole point: nothing here depends on a commercial solver.
+
+pyomo==6.10.0
+highspy==1.14.0
+
+numpy==2.3.2
+pandas==2.3.2
+matplotlib==3.10.6
+
+# For running the notebook itself.
+jupyterlab>=4.0
+nbformat>=5.10
