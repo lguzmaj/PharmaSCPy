@@ -42,3 +42,16 @@ cost_breakdown_by_category.png
 # Jupyter
 # ---------------------------------------------------------------------------
 .ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Package build, tooling and run outputs (added with the src/pharmascpy refactor)
+# ---------------------------------------------------------------------------
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+results/

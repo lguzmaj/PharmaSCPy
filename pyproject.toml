@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PharmaSCPy"
+version = "0.1.0"
+description = "Two-stage stochastic design of pharmaceutical supply chains with fixed or mobile manufacturing modules, built on Pyomo."
+readme = "README.md"
+requires-python = ">=3.11"
+keywords = ["pharmaceutical", "supply chain", "stochastic programming", "pyomo", "modular manufacturing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "pyomo>=6.7",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+    "highspy>=1.7",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+gurobi = ["gurobipy>=11"]
+excel = ["openpyxl>=3.1"]
+geo = ["cartopy>=0.22", "seaborn>=0.13"]
+dev = ["pytest>=8", "pytest-cov", "ruff>=0.5", "openpyxl>=3.1"]
+
+[project.scripts]
+pharmascpy = "pharmascpy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-m 'not slow'"
+markers = [
+    "slow: long-running regression solves of the full case studies",
+    "gurobi: requires a Gurobi installation and licence",
+    "data: requires the Medicare Part D CSV files under PharmaSCPy/data",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+extend-exclude = ["*.ipynb", "PharmaSCPy/"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pharmascpy"]

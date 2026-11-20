@@ -1,0 +1,125 @@
+name: large_centralized
+description: Larger case study served by a single supplier, synthesis module, tableting site and warehouse.
+periods: 6
+big_m_flow: 1000000.0
+materials:
+  raw_materials: [RM1]
+  apis: [API1]
+  drug_products: [DP1]
+  api_recipe:
+    API1:
+      RM1: 1.0
+  tablet_recipe:
+    DP1:
+      API1: 1.0
+  synthesis_yield:
+    API1: 0.908
+  tableting_yield:
+    DP1: 0.97
+network:
+  suppliers: [S1]
+  synthesis_sites: [M1]
+  tableting_sites: [T1]
+  warehouses: [W1]
+  distribution_centers: [DC1, DC2, DC3, DC4, DC5, DC6, DC7, DC8, DC9, DC10]
+  candidate_locations: [LOC1]
+  initial_module_location:
+    M1: LOC1
+  coordinates:
+    S1: [41.8781, -87.6298]
+    M1: [39.7684, -86.1581]
+    W1: [43.2731, -89.4012]
+    T1: [42.2808, -83.743]
+    DC1: [36.1627, -90.7816]
+    DC2: [39.0997, -94.5786]
+    DC3: [41.2565, -95.9345]
+    DC4: [38.1516, -94.0134]
+    DC5: [42.5147, -88.0578]
+    DC6: [41.1106, -91.2073]
+    DC7: [41.0814, -85.1386]
+    DC8: [40.4167, -86.8753]
+    DC9: [38.2527, -85.7585]
+    DC10: [37.9577, -87.5557]
+    LOC1: [38.7684, -86.1581]
+  edges:
+  - [S1, M1]
+  - [M1, T1]
+  - [T1, W1]
+  - [W1, DC1]
+  - [W1, DC2]
+  - [W1, DC3]
+  - [W1, DC4]
+  - [W1, DC5]
+  - [W1, DC6]
+  - [W1, DC7]
+  - [W1, DC8]
+  - [W1, DC9]
+  - [W1, DC10]
+capacities:
+  supplier:
+    S1:
+      RM1: 40000.0
+  synthesis:
+    M1: 20000
+  tableting:
+    T1: 30000
+  warehouse:
+    W1: 500000
+utility_rates:
+  electricity_synthesis:
+    M1: 25
+  electricity_tableting:
+    T1: 2.5
+  cold_synthesis:
+    M1: 8000
+  cold_tableting:
+    T1: 1500
+  hot_synthesis:
+    M1: 10000
+  hot_tableting:
+    T1: 2500
+costs:
+  raw_material:
+    S1:
+      RM1: 10.0
+  synthesis:
+    M1: 60
+  tableting:
+    T1: 25
+  transport: 0.6
+  electricity: 0.1
+  cold_utility: 0.015
+  hot_utility: 0.02
+  inventory_holding:
+    W1: 2.0
+  module_relocation_per_km: 4.0
+  node_activation: 200000.0
+  shortage_penalty: 10000.0
+  excess_penalty: 1000.0
+demand:
+  base:
+    DP1:
+      DC1: 500.0
+      DC2: 800.0
+      DC3: 700.0
+      DC4: 1000.0
+      DC5: 500.0
+      DC6: 250.0
+      DC7: 300.0
+      DC8: 400.0
+      DC9: 600.0
+      DC10: 350.0
+  seasonal:
+    DC1: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC2: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC3: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC4: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC5: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC6: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC7: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC8: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC9: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+    DC10: [1.0, 0.9, 1.1, 1.3, 1.5, 2.0]
+  round_down: true
+metadata:
+  source: Case Study Comparison/PSCPyomoCentralized.ipynb

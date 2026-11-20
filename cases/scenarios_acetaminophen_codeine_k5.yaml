@@ -1,0 +1,80 @@
+source:
+  method: sigma_bounds
+  k: 5
+  baseline: 2534332.0
+  n_samples: 10000
+  seed: 42
+  yoy_mean_pct: -0.4774535633371815
+  yoy_std_pct: 10.199085643948894
+  operational_factors: legacy
+scenarios:
+- label: SC1
+  name: Very_Low
+  probability: 0.1003
+  demand_multiplier: 0.8154
+  representative_demand: 2066584.0
+  demand_range: [1508375.0, 2188746.0]
+  demand_volatility: 0.052
+  synthesis_capacity_factor: 1.0
+  synthesis_capacity_overrides: {}
+  api_yield_factor: 1.0
+  api_yield_overrides: {}
+  raw_material_cost_multiplier: 1.0
+  transport_cost_multiplier: 1.0
+  energy_cost_multiplier: 1.0
+- label: SC2
+  name: Low
+  probability: 0.2297
+  demand_multiplier: 0.9122
+  representative_demand: 2311911.0
+  demand_range: [2188746.0, 2406925.0]
+  demand_volatility: 0.0265
+  synthesis_capacity_factor: 1.0
+  synthesis_capacity_overrides: {}
+  api_yield_factor: 1.0
+  api_yield_overrides: {}
+  raw_material_cost_multiplier: 1.0
+  transport_cost_multiplier: 1.0
+  energy_cost_multiplier: 1.0
+- label: SC3
+  name: Normal
+  probability: 0.34
+  demand_multiplier: 0.995
+  representative_demand: 2521705.0
+  demand_range: [2406925.0, 2634700.0]
+  demand_volatility: 0.0257
+  synthesis_capacity_factor: 1.0
+  synthesis_capacity_overrides: {}
+  api_yield_factor: 1.0
+  api_yield_overrides: {}
+  raw_material_cost_multiplier: 1.0
+  transport_cost_multiplier: 1.0
+  energy_cost_multiplier: 1.0
+- label: SC4
+  name: High
+  probability: 0.2297
+  demand_multiplier: 1.0777
+  representative_demand: 2731282.0
+  demand_range: [2634700.0, 2853098.0]
+  demand_volatility: 0.0228
+  synthesis_capacity_factor: 1.0
+  synthesis_capacity_overrides: {}
+  api_yield_factor: 1.0
+  api_yield_overrides: {}
+  raw_material_cost_multiplier: 1.023
+  transport_cost_multiplier: 1.016
+  energy_cost_multiplier: 1.012
+- label: SC5
+  name: Very_High
+  probability: 0.1003
+  demand_multiplier: 1.1747
+  representative_demand: 2977070.0
+  demand_range: [2853098.0, 3537081.0]
+  demand_volatility: 0.0361
+  synthesis_capacity_factor: 1.0
+  synthesis_capacity_overrides: {}
+  api_yield_factor: 1.0
+  api_yield_overrides: {}
+  raw_material_cost_multiplier: 1.052
+  transport_cost_multiplier: 1.035
+  energy_cost_multiplier: 1.026
