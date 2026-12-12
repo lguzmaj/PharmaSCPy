@@ -41,6 +41,9 @@ python -m pip install -e ".[dev]"
 
 ## Quick start
 
+New to the package? [examples/tutorial_step_by_step.ipynb](examples/tutorial_step_by_step.ipynb)
+walks through every piece (case, scenarios, model, solve, results) on the small case with HiGHS.
+
 ```python
 from pharmascpy import load_case, load_scenarios, solve, SolverSettings
 
